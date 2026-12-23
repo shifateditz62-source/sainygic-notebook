@@ -1,0 +1,6 @@
+{
+  "name": "Sainygic Notebook",
+  "description": "An offline-first, distraction-free OLED mobile note-taking app with rich formatting, folders, voice notes, search, PIN lock, and local JSON/PDF/TXT portability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
